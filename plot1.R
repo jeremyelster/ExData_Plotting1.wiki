@@ -15,3 +15,4 @@ hist(febdata$Global_active_power,
      xlab = "Global Active Power (kilowatts)",
      main = "Global Active Power")
 dev.off()
+
